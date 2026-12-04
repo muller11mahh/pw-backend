@@ -8,6 +8,7 @@ def inicio():
         "index.html",
         titulo="Meu site incrivel",
         mensagem="Bem-vindo(a)",
+        clima="Ensolarado",
         autor="mah"
     )
 
